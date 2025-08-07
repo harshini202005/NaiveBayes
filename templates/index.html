@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Titanic Survival Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Titanic Survival Predictor</h2>
+    <form action="/predict" method="post">
+        <label for="pclass">Passenger Class:</label>
+        <input type="number" name="pclass" required><br><br>
+
+        <label for="sex">Sex:</label>
+        <select name="sex">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" name="age" step="0.1" required><br><br>
+
+        <label for="fare">Fare:</label>
+        <input type="number" name="fare" step="0.01" required><br><br>
+
+        <label for="embarked">Embarked:</label>
+        <select name="embarked">
+            <option value="S">Southampton</option>
+            <option value="C">Cherbourg</option>
+            <option value="Q">Queenstown</option>
+        </select><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>
